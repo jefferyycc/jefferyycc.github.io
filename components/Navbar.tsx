@@ -18,8 +18,8 @@ export default function Navbar() {
 
   const navItems = [
     { label: 'About', href: '#about' },
-    { label: 'Selected Work', href: '#projects' },
     { label: 'Experience', href: '#experience' },
+    { label: 'Selected Work', href: '#projects' },
     { label: 'Education', href: '#education' },
   ]
 
@@ -31,30 +31,29 @@ export default function Navbar() {
           : 'bg-transparent'
       }`}
     >
-      <div className="max-w-6xl mx-auto px-6 py-6 flex justify-between items-center">
+      <div className="max-w-[59rem] mx-auto px-6 py-3 md:py-4 flex justify-between items-center">
         <Link
           href="#hero"
-          className="text-xl font-bold tracking-tight text-charcoal hover:text-terracotta transition-colors border-b-2 border-terracotta pb-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-terracotta"
+          aria-label="Back to top"
+          className="inline-flex min-h-11 min-w-11 items-center text-xl font-bold tracking-tight text-charcoal hover:text-coffee transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-coffee"
         >
-          JY
+          <span className="border-b-2 border-gold pb-0.5">JY</span>
         </Link>
 
         {/* Desktop nav */}
-        <div className="hidden md:flex gap-8 items-center">
+        <div className="hidden md:flex gap-6 lg:gap-8 items-center">
           {navItems.map((item) => (
             <a
               key={item.label}
               href={item.href}
-              className="text-charcoal hover:text-terracotta transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-terracotta rounded-sm"
+              className="inline-flex min-h-11 items-center text-charcoal hover:text-coffee transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-coffee rounded-sm"
             >
               {item.label}
             </a>
           ))}
           <a
-            href="https://www.linkedin.com/in/jefferyycc/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center rounded-full bg-charcoal px-4 py-2 text-sm font-semibold text-cream hover:bg-terracotta focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-terracotta"
+            href="#contact"
+            className="inline-flex min-h-11 items-center rounded-full bg-coffee px-5 py-2 text-sm font-semibold text-cream hover:bg-charcoal focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-coffee"
           >
             Contact
           </a>
@@ -63,14 +62,14 @@ export default function Navbar() {
         {/* Mobile menu button */}
         <button
           onClick={() => setIsOpen(!isOpen)}
-          className="md:hidden flex flex-col gap-1 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-terracotta"
+          className="md:hidden -mr-2.5 flex h-11 w-11 flex-col items-center justify-center gap-1 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-coffee"
           aria-label={isOpen ? 'Close navigation menu' : 'Open navigation menu'}
           aria-expanded={isOpen}
           aria-controls="mobile-nav"
         >
           <span
             className={`w-6 h-0.5 bg-charcoal transition-all ${
-              isOpen ? 'rotate-45 translate-y-2' : ''
+              isOpen ? 'rotate-45 translate-y-1.5' : ''
             }`}
           />
           <span
@@ -80,7 +79,7 @@ export default function Navbar() {
           />
           <span
             className={`w-6 h-0.5 bg-charcoal transition-all ${
-              isOpen ? '-rotate-45 -translate-y-2' : ''
+              isOpen ? '-rotate-45 -translate-y-1.5' : ''
             }`}
           />
         </button>
@@ -90,25 +89,23 @@ export default function Navbar() {
       {isOpen && (
         <div
           id="mobile-nav"
-          className="md:hidden bg-cream/95 backdrop-blur-sm border-t border-light-accent"
+          className="md:hidden bg-cream shadow-sm border-t border-light-accent"
         >
-          <div className="max-w-6xl mx-auto px-6 py-4 flex flex-col gap-4">
+          <div className="max-w-[59rem] mx-auto px-6 py-3 flex flex-col gap-1">
             {navItems.map((item) => (
               <a
                 key={item.label}
                 href={item.href}
-                className="text-charcoal hover:text-terracotta transition-colors py-2 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-terracotta rounded-sm"
+                className="text-charcoal hover:text-coffee transition-colors py-3 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-coffee rounded-sm"
                 onClick={() => setIsOpen(false)}
               >
                 {item.label}
               </a>
             ))}
             <a
-              href="https://www.linkedin.com/in/jefferyycc/"
-              target="_blank"
-              rel="noopener noreferrer"
+              href="#contact"
               onClick={() => setIsOpen(false)}
-              className="inline-flex items-center justify-center rounded-full bg-charcoal px-4 py-3 text-sm font-semibold text-cream hover:bg-terracotta focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-terracotta"
+              className="inline-flex items-center justify-center rounded-full bg-coffee mt-2 px-4 py-3 text-sm font-semibold text-cream hover:bg-charcoal focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-coffee"
             >
               Contact
             </a>

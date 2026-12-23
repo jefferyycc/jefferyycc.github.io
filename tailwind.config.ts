@@ -8,11 +8,12 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        'cream': '#F5F0EB',
-        'charcoal': '#2C2825',
-        'terracotta': '#C4704B',
-        'stone': '#695D57',
-        'light-accent': '#E8DDD3',
+        'cream': '#FAF9F7',
+        'charcoal': '#2A2928',
+        'coffee': '#705741',
+        'gold': '#D4AF37', // decoration only: too light for text
+        'stone': '#62605D',
+        'light-accent': '#EEE8E2',
       },
       fontFamily: {
         'sans': ['var(--font-sans)', 'sans-serif'],

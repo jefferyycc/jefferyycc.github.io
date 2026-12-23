@@ -16,9 +16,9 @@ export default function Education() {
   return (
     <section
       id="education"
-      className="py-20 px-6 scroll-mt-24"
+      className="py-14 md:py-16 px-6 scroll-mt-8 md:scroll-mt-10"
     >
-      <div className="max-w-5xl mx-auto">
+      <div className="max-w-4xl mx-auto">
         <motion.h2
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -42,22 +42,15 @@ export default function Education() {
           }}
           className="space-y-8"
         >
-          {education.map((edu, index) => (
+          {education.map((edu) => (
             <motion.div
               key={edu.id}
               variants={itemVariants}
-              className="pl-6 relative"
             >
-              {/* Dot centered at top of entry */}
-              <div className="absolute -left-[9px] top-[3px] w-[18px] h-[18px] bg-stone rounded-full z-10" />
-              {/* Bar starts from bottom of dot, bridges gap to next entry */}
-              {index < education.length - 1 && (
-                <div className="absolute left-0 top-[21px] bottom-[-2rem] w-0.5 bg-stone" />
-              )}
               <h3 className="text-xl font-semibold text-charcoal">
                 {edu.degree}
               </h3>
-              <p className="text-terracotta font-medium">{edu.institution}</p>
+              <p className="mt-1 font-medium text-coffee">{edu.institution}</p>
             </motion.div>
           ))}
         </motion.div>

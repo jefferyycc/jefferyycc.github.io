@@ -26,9 +26,9 @@ export default function About() {
   return (
     <section
       id="about"
-      className="py-20 px-6 scroll-mt-24"
+      className="py-14 md:py-16 px-6 scroll-mt-8 md:scroll-mt-10"
     >
-      <div className="max-w-5xl mx-auto">
+      <div className="max-w-4xl mx-auto">
         <motion.h2
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -44,7 +44,7 @@ export default function About() {
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, margin: '-100px' }}
-          className="space-y-6"
+          className="max-w-[45rem] space-y-6"
         >
           {aboutParagraphs.map((paragraph, index) => (
             <motion.p

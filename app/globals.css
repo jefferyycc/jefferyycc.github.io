@@ -28,8 +28,8 @@ html {
 
 body {
   font-family: var(--font-sans), sans-serif;
-  background-color: #f5f0eb;
-  color: #2c2825;
+  background-color: #FAF9F7;
+  color: #2A2928;
   overflow-x: hidden;
 }
 
@@ -64,15 +64,8 @@ button {
 
 a:focus-visible,
 button:focus-visible {
-  outline: 2px solid #c4704b;
+  outline: 2px solid #705741;
   outline-offset: 3px;
-}
-
-/* Hero background — tighten overlay on mobile where layout stacks vertically */
-@media (max-width: 640px) {
-  #hero > [aria-hidden="true"]:nth-child(2) {
-    background: rgba(245, 240, 235, 0.92) !important;
-  }
 }
 
 /* Custom scrollbar */
@@ -81,14 +74,22 @@ button:focus-visible {
 }
 
 ::-webkit-scrollbar-track {
-  background: #f5f0eb;
+  background: #FAF9F7;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #695D57;
+  background: #62605D;
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #c4704b;
+  background: #705741;
+}
+
+/* Printing or saving as PDF: show sections that animate in on scroll */
+@media print {
+  * {
+    opacity: 1 !important;
+    transform: none !important;
+  }
 }

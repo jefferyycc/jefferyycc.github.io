@@ -6,10 +6,10 @@ PURPOSE
 Personal portfolio site for Jeffery Yu.
 
 Primary positioning:
-- Senior Backend / Platform Engineer
+- Senior Software Engineer, Infrastructure & Developer Platforms
 
 Secondary positioning:
-- Applied AI / AI Systems
+- AI Infrastructure / Developer Experience
 
 CURRENT STACK
 -------------
@@ -25,14 +25,14 @@ CURRENT SITE SECTIONS
 1. Navbar
 2. Hero
 3. About
-4. Selected Work
-5. Experience
+4. Experience
+5. Selected Work
 6. Education
 7. Let's connect
 
 CURRENT CONTENT COUNTS
 ----------------------
-- 3 projects
+- 1 project
 - 4 experience entries
 - 2 education entries
 - 2 about paragraphs
@@ -52,5 +52,4 @@ NOTES
 -----
 - The site is exported statically with Next.js.
 - Fonts are loaded through next/font instead of runtime Google Fonts imports.
-- The hero image is a public JPG asset and should stay compressed because it is a large above-the-fold asset.
-- The d3/ and d3-lab-exercise/ folders are legacy/archive materials and not part of the main portfolio narrative.
+- The link-preview image is `public/og-image.png` (1200×630); the portrait and site icon both use `public/avatar.png`.

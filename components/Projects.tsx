@@ -4,33 +4,14 @@ import { motion } from 'framer-motion'
 import { projects } from '@/lib/data'
 
 export default function Projects() {
-  const containerVariants = {
-    hidden: { opacity: 0 },
-    visible: {
-      opacity: 1,
-      transition: {
-        staggerChildren: 0.15,
-      },
-    },
-  }
-
-  const itemVariants = {
-    hidden: { opacity: 0, y: 20 },
-    visible: {
-      opacity: 1,
-      y: 0,
-      transition: { duration: 0.6, ease: 'easeOut' },
-    },
-  }
-
-  const [featuredProject, ...otherProjects] = projects
+  const [project] = projects
 
   return (
     <section
       id="projects"
-      className="py-20 px-6 bg-cream scroll-mt-24"
+      className="py-14 md:py-16 px-6 bg-cream scroll-mt-8 md:scroll-mt-10"
     >
-      <div className="max-w-5xl mx-auto">
+      <div className="max-w-4xl mx-auto">
         <motion.h2
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -48,156 +29,38 @@ export default function Projects() {
           viewport={{ once: true, margin: '-100px' }}
           className="text-lg text-stone leading-relaxed mb-12"
         >
-          A few selected projects that reflect how I think about product,
-          systems, and practical AI work.
+          A recent project outside my day job.
         </motion.p>
 
-        {featuredProject && (
+        {project && (
           <motion.article
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
             viewport={{ once: true, margin: '-100px' }}
-            className="grid gap-8 lg:grid-cols-[1.25fr,0.85fr] rounded-[2rem] border border-stone/20 bg-light-accent/80 p-8 md:p-10 mb-8"
+            className="grid gap-8 lg:grid-cols-[1.25fr,0.85fr] rounded-[2rem] border border-stone/20 bg-light-accent/80 p-6 md:p-10"
           >
             <div>
-              <div className="flex flex-wrap items-center gap-3 mb-4">
-                <span className="rounded-full bg-charcoal px-3 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-cream">
-                  Featured
-                </span>
-                <span className="text-sm font-medium text-stone">
-                  {featuredProject.year}
-                </span>
-              </div>
-
               <h3 className="text-3xl md:text-4xl font-semibold text-charcoal mb-2">
-                {featuredProject.name}
+                {project.name}
               </h3>
 
-              {featuredProject.subtitle && (
-                <p className="text-lg font-medium text-terracotta mb-4">
-                  {featuredProject.subtitle}
+              {project.subtitle && (
+                <p className="text-lg font-medium text-coffee mb-4">
+                  {project.subtitle}
+                  <span className="font-normal text-stone"> · {project.year}</span>
                 </p>
               )}
 
               <p className="text-lg text-stone leading-relaxed mb-5">
-                {featuredProject.description}
-              </p>
-
-              <p className="text-charcoal leading-relaxed mb-4">
-                {featuredProject.role}
-              </p>
-
-              <p className="text-stone leading-relaxed mb-6">
-                {featuredProject.impact}
-              </p>
-
-              <div className="flex flex-wrap gap-2 mb-6">
-                {featuredProject.tags.map((tag) => (
-                  <span
-                    key={tag}
-                    className="inline-block bg-cream text-charcoal text-xs font-medium px-3 py-1 rounded-full border border-stone/20"
-                  >
-                    {tag}
-                  </span>
-                ))}
-              </div>
-
-              {'demoUrl' in featuredProject && featuredProject.demoUrl && (
-                <a
-                  href={featuredProject.demoUrl as string}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 rounded-full bg-charcoal px-5 py-2.5 text-sm font-semibold text-cream hover:bg-terracotta transition-colors"
-                >
-                  <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                    <path d="M8 5v14l11-7z" />
-                  </svg>
-                  Watch demo
-                </a>
-              )}
-            </div>
-
-            <div className="rounded-[1.5rem] bg-cream/80 p-6">
-              <p className="text-sm uppercase tracking-[0.2em] text-stone mb-4">
-                Highlights
-              </p>
-              <ul className="space-y-4">
-                {featuredProject.highlights.map((highlight) => (
-                  <li
-                    key={highlight}
-                    className="flex gap-3 text-charcoal leading-relaxed"
-                  >
-                    <span className="mt-2 h-2 w-2 shrink-0 rounded-full bg-terracotta" />
-                    <span>{highlight}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </motion.article>
-        )}
-
-        <motion.div
-          variants={containerVariants}
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true, margin: '-100px' }}
-          className="grid grid-cols-1 md:grid-cols-2 gap-8"
-        >
-          {otherProjects.map((project) => (
-            <motion.article
-              key={project.id}
-              variants={itemVariants}
-              className="bg-light-accent rounded-[1.75rem] p-8 hover:shadow-lg transition-shadow duration-300"
-            >
-              <div className="flex justify-between items-start mb-4">
-                <div>
-                  <h3 className="text-2xl font-semibold text-charcoal">
-                    {project.name}
-                  </h3>
-                  {project.subtitle && (
-                    <p className="text-terracotta font-medium">
-                      {project.subtitle}
-                    </p>
-                  )}
-                </div>
-                <span className="text-stone text-sm font-medium">
-                  {project.year}
-                </span>
-              </div>
-
-              <p className="text-stone leading-relaxed mb-6">
                 {project.description}
               </p>
 
-              <div className="space-y-5 mb-6">
-                <p className="text-charcoal leading-relaxed">
-                  {project.role}
-                </p>
+              <p className="text-charcoal leading-relaxed mb-6">
+                {project.role}
+              </p>
 
-                <p className="text-stone leading-relaxed">
-                  {project.impact}
-                </p>
-
-                <div>
-                  <p className="text-xs uppercase tracking-[0.2em] text-stone mb-2">
-                    Highlights
-                  </p>
-                  <ul className="space-y-3">
-                    {project.highlights.map((highlight) => (
-                      <li
-                        key={highlight}
-                        className="flex gap-3 text-sm text-charcoal leading-relaxed"
-                      >
-                        <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-terracotta" />
-                        <span>{highlight}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              </div>
-
-              <div className="flex flex-wrap gap-2">
+              <div className="flex flex-wrap gap-2 mb-6">
                 {project.tags.map((tag) => (
                   <span
                     key={tag}
@@ -207,9 +70,40 @@ export default function Projects() {
                   </span>
                 ))}
               </div>
-            </motion.article>
-          ))}
-        </motion.div>
+
+              {'demoUrl' in project && project.demoUrl && (
+                <a
+                  href={project.demoUrl as string}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex min-h-11 items-center gap-2 rounded-full bg-coffee px-5 py-2.5 text-sm font-semibold text-cream hover:bg-charcoal transition-colors"
+                >
+                  <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M8 5v14l11-7z" />
+                  </svg>
+                  Watch demo
+                </a>
+              )}
+            </div>
+
+            <div className="rounded-[1.5rem] bg-cream/80 p-5 md:p-6">
+              <p className="text-sm uppercase tracking-[0.2em] text-stone mb-4">
+                Highlights
+              </p>
+              <ul className="space-y-4">
+                {project.highlights.map((highlight) => (
+                  <li
+                    key={highlight}
+                    className="flex gap-3 text-charcoal leading-relaxed"
+                  >
+                    <span className="mt-[0.7rem] h-1 w-1 shrink-0 rounded-full bg-gold" />
+                    <span>{highlight}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </motion.article>
+        )}
       </div>
     </section>
   )

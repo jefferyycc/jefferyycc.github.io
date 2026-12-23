@@ -32,3 +32,8 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# private working notes and agent files (this repo is public)
+/CLAUDE.md
+/AGENTS.md
+/.claude/

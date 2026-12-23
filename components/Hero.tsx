@@ -26,71 +26,68 @@ export default function Hero() {
   return (
     <section
       id="hero"
-      className="relative min-h-screen flex items-center px-6 pt-24 pb-20 overflow-hidden"
+      className="relative px-6 pt-24 pb-8 md:pt-40 md:pb-16"
     >
-      {/* Background photo */}
-      <div
-        className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-        style={{ backgroundImage: "url('/hero-bg.JPG')", backgroundPosition: 'center 35%' }}
-        aria-hidden="true"
-      />
-      {/* Gradient overlay — cream left for text legibility, fading to reveal ocean right */}
-      <div
-        className="absolute inset-0"
-        style={{
-          background: 'linear-gradient(105deg, rgba(245,240,235,0.96) 0%, rgba(245,240,235,0.88) 45%, rgba(245,240,235,0.45) 75%, rgba(245,240,235,0.15) 100%)',
-        }}
-        aria-hidden="true"
-      />
-
       <motion.div
-        className="relative z-10 max-w-4xl mx-auto w-full"
+        className="relative z-10 max-w-4xl mx-auto w-full flex flex-col gap-8 md:flex-row-reverse md:items-center md:justify-between md:gap-12"
         variants={containerVariants}
         initial="hidden"
         animate="visible"
       >
-        <motion.h1
+        {/* To change the portrait, replace public/avatar.png (square). */}
+        <motion.img
           variants={itemVariants}
-          className="font-serif text-6xl md:text-8xl font-bold text-charcoal mb-8 tracking-tight"
-        >
-          Jeffery Yu
-        </motion.h1>
+          src="/avatar.png"
+          alt="Illustrated portrait of Jeffery Yu"
+          width={640}
+          height={640}
+          className="h-28 w-28 shrink-0 rounded-full border border-stone/20 bg-white md:h-56 md:w-56 lg:h-72 lg:w-72"
+        />
 
-        <motion.p
-          variants={itemVariants}
-          className="max-w-2xl text-2xl md:text-3xl text-charcoal font-medium leading-tight mb-5"
-        >
-          Backend and platform engineer focused on reliable systems,
-          distributed infrastructure, and the platforms behind AI products.
-        </motion.p>
-
-        <motion.p
-          variants={itemVariants}
-          className="max-w-2xl text-base md:text-lg text-stone leading-relaxed mb-10"
-        >
-          Over the past decade I&apos;ve worked across Oracle, Splunk, and HTC,
-          building cloud infrastructure, backend APIs, developer tooling, and
-          systems foundations that scale.
-        </motion.p>
-
-        <motion.div
-          variants={itemVariants}
-          className="flex flex-col sm:flex-row items-start gap-3 mb-10"
-        >
-          <a
-            href="#projects"
-            className="inline-flex items-center justify-center rounded-full bg-charcoal border border-transparent px-7 py-3 text-sm font-semibold text-cream hover:bg-terracotta transition-colors w-full sm:w-auto sm:min-w-[160px]"
+        <div>
+          <motion.h1
+            variants={itemVariants}
+            className="font-serif text-6xl lg:text-8xl font-bold text-charcoal mb-8 tracking-tight"
           >
-            Selected work
-          </a>
-          <a
-            href="#contact"
-            className="inline-flex items-center justify-center rounded-full border border-stone/40 px-7 py-3 text-sm font-semibold text-charcoal hover:border-terracotta hover:text-terracotta transition-colors w-full sm:w-auto sm:min-w-[160px]"
-          >
-            Contact me
-          </a>
-        </motion.div>
+            Jeffery Yu
+          </motion.h1>
 
+          <motion.p
+            variants={itemVariants}
+            className="max-w-2xl text-balance text-2xl md:text-3xl text-charcoal font-medium leading-tight mb-5"
+          >
+            Senior software engineer building infrastructure and
+            developer platforms.
+          </motion.p>
+
+          <motion.p
+            variants={itemVariants}
+            className="max-w-2xl text-pretty text-lg text-stone leading-relaxed mb-10"
+          >
+            9+ years across Oracle, Splunk, and HTC: automating fleet operations
+            across 60+ sites, shipping backend APIs for a multi-tenant analytics
+            cloud, and setting up AI-assisted{' '}
+            <span className="whitespace-nowrap">on-call</span> workflows.
+          </motion.p>
+
+          <motion.div
+            variants={itemVariants}
+            className="flex flex-col sm:flex-row items-start gap-3"
+          >
+            <a
+              href="#experience"
+              className="inline-flex items-center justify-center rounded-full bg-coffee border border-transparent px-7 py-3 text-sm font-semibold text-cream hover:bg-charcoal transition-colors w-full sm:w-auto sm:min-w-[160px]"
+            >
+              View experience
+            </a>
+            <a
+              href="#contact"
+              className="inline-flex items-center justify-center rounded-full border border-stone/40 px-7 py-3 text-sm font-semibold text-charcoal hover:border-coffee hover:text-coffee transition-colors w-full sm:w-auto sm:min-w-[160px]"
+            >
+              Contact me
+            </a>
+          </motion.div>
+        </div>
       </motion.div>
     </section>
   )

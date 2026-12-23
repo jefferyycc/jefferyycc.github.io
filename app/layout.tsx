@@ -17,35 +17,36 @@ const lora = Lora({
 const gaMeasurementId = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID
 
 export const metadata: Metadata = {
-  title: 'Jeffery Yu | Senior Backend Engineer',
+  title: 'Jeffery Yu | Senior Software Engineer, Infrastructure & Developer Platforms',
   description:
-    'Jeffery Yu — senior backend engineer with 10+ years building cloud infrastructure, platform tooling, and AI-powered workflows at Oracle, Splunk, and HTC.',
+    'Jeffery Yu — senior software engineer with 9+ years building cloud infrastructure, developer platforms, and AI-assisted engineering workflows at Oracle, Splunk, and HTC.',
   metadataBase: new URL('https://jefferyycc.github.io'),
   alternates: {
     canonical: '/',
   },
+  icons: { icon: '/avatar.png', apple: '/avatar.png' },
   openGraph: {
-    title: 'Jeffery Yu | Senior Backend Engineer',
+    title: 'Jeffery Yu | Senior Software Engineer, Infrastructure & Developer Platforms',
     description:
-      'Senior backend engineer with 10+ years building cloud infrastructure, platform tooling, and AI-powered workflows at Oracle, Splunk, and HTC.',
+      'Senior software engineer with 9+ years building cloud infrastructure, developer platforms, and AI-assisted engineering workflows at Oracle, Splunk, and HTC.',
     url: 'https://jefferyycc.github.io',
     siteName: 'Jeffery Yu',
     type: 'website',
     images: [
       {
-        url: '/hero-bg.JPG',
+        url: '/og-image.png',
         width: 1200,
         height: 630,
-        alt: 'Jeffery Yu portrait',
+        alt: 'Jeffery Yu, senior software engineer, infrastructure and developer platforms',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Jeffery Yu | Senior Backend Engineer',
+    title: 'Jeffery Yu | Senior Software Engineer, Infrastructure & Developer Platforms',
     description:
-      'Senior backend engineer with 10+ years building cloud infrastructure, platform tooling, and AI-powered workflows at Oracle, Splunk, and HTC.',
-    images: ['/hero-bg.JPG'],
+      'Senior software engineer with 9+ years building cloud infrastructure, developer platforms, and AI-assisted engineering workflows at Oracle, Splunk, and HTC.',
+    images: ['/og-image.png'],
   },
   robots: {
     index: true,
