@@ -86,7 +86,7 @@ export default function Experience() {
                   {(job.skills as string[]).map((skill) => (
                     <span
                       key={skill}
-                      className="inline-block bg-light-accent text-charcoal text-xs font-medium px-3 py-1 rounded-full border border-stone/20"
+                      className="inline-block bg-light-accent text-charcoal text-xs font-medium px-3 py-1 rounded-full border border-silver/60"
                     >
                       {skill}
                     </span>

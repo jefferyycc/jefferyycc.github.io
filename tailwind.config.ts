@@ -8,12 +8,14 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        'cream': '#FAF9F7',
-        'charcoal': '#2A2928',
-        'coffee': '#705741',
+        'cream': '#FFFFFF', // page background
+        'light-accent': '#F5EEE6', // cards and tags
+        'coffee': '#5F5348', // buttons, links, company names
+        'coffee-dark': '#453B32', // button hover
         'gold': '#D4AF37', // decoration only: too light for text
-        'stone': '#62605D',
-        'light-accent': '#EEE8E2',
+        'silver': '#B9BDC1', // borders and dividers
+        'stone': '#5C5C5C', // secondary text
+        'charcoal': '#1C1C1E', // main text
       },
       fontFamily: {
         'sans': ['var(--font-sans)', 'sans-serif'],

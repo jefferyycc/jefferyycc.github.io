@@ -41,7 +41,7 @@ export default function Hero() {
           alt="Illustrated portrait of Jeffery Yu"
           width={640}
           height={640}
-          className="h-28 w-28 shrink-0 rounded-full border border-stone/20 bg-white md:h-56 md:w-56 lg:h-72 lg:w-72"
+          className="h-28 w-28 shrink-0 rounded-full border border-silver/60 bg-white md:h-56 md:w-56 lg:h-72 lg:w-72"
         />
 
         <div>
@@ -76,13 +76,13 @@ export default function Hero() {
           >
             <a
               href="#experience"
-              className="inline-flex items-center justify-center rounded-full bg-coffee border border-transparent px-7 py-3 text-sm font-semibold text-cream hover:bg-charcoal transition-colors w-full sm:w-auto sm:min-w-[160px]"
+              className="inline-flex items-center justify-center rounded-full bg-coffee border border-transparent px-7 py-3 text-sm font-semibold text-cream hover:bg-coffee-dark transition-colors w-full sm:w-auto sm:min-w-[160px]"
             >
               View experience
             </a>
             <a
               href="#contact"
-              className="inline-flex items-center justify-center rounded-full border border-stone/40 px-7 py-3 text-sm font-semibold text-charcoal hover:border-coffee hover:text-coffee transition-colors w-full sm:w-auto sm:min-w-[160px]"
+              className="inline-flex items-center justify-center rounded-full border border-silver px-7 py-3 text-sm font-semibold text-charcoal hover:border-coffee hover:text-coffee transition-colors w-full sm:w-auto sm:min-w-[160px]"
             >
               Contact me
             </a>

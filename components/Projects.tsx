@@ -38,7 +38,7 @@ export default function Projects() {
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
             viewport={{ once: true, margin: '-100px' }}
-            className="grid gap-8 lg:grid-cols-[1.25fr,0.85fr] rounded-[2rem] border border-stone/20 bg-light-accent/80 p-6 md:p-10"
+            className="grid gap-8 lg:grid-cols-[1.25fr,0.85fr] rounded-[2rem] border border-silver/60 bg-light-accent/80 p-6 md:p-10"
           >
             <div>
               <h3 className="text-3xl md:text-4xl font-semibold text-charcoal mb-2">
@@ -64,7 +64,7 @@ export default function Projects() {
                 {project.tags.map((tag) => (
                   <span
                     key={tag}
-                    className="inline-block bg-cream text-charcoal text-xs font-medium px-3 py-1 rounded-full border border-stone/20"
+                    className="inline-block bg-cream text-charcoal text-xs font-medium px-3 py-1 rounded-full border border-silver/60"
                   >
                     {tag}
                   </span>
@@ -76,7 +76,7 @@ export default function Projects() {
                   href={project.demoUrl as string}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex min-h-11 items-center gap-2 rounded-full bg-coffee px-5 py-2.5 text-sm font-semibold text-cream hover:bg-charcoal transition-colors"
+                  className="inline-flex min-h-11 items-center gap-2 rounded-full bg-coffee px-5 py-2.5 text-sm font-semibold text-cream hover:bg-coffee-dark transition-colors"
                 >
                   <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                     <path d="M8 5v14l11-7z" />

@@ -8,7 +8,7 @@ export default function Footer() {
   return (
     <footer
       id="contact"
-      className="py-14 md:py-16 px-6 border-t border-light-accent scroll-mt-8 md:scroll-mt-10"
+      className="py-14 md:py-16 px-6 border-t border-silver/60 scroll-mt-8 md:scroll-mt-10"
     >
       <motion.div
         initial={{ opacity: 0, y: 20 }}

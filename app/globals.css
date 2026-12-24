@@ -28,8 +28,8 @@ html {
 
 body {
   font-family: var(--font-sans), sans-serif;
-  background-color: #FAF9F7;
-  color: #2A2928;
+  background-color: #FFFFFF;
+  color: #1C1C1E;
   overflow-x: hidden;
 }
 
@@ -64,7 +64,7 @@ button {
 
 a:focus-visible,
 button:focus-visible {
-  outline: 2px solid #705741;
+  outline: 2px solid #5F5348;
   outline-offset: 3px;
 }
 
@@ -74,16 +74,16 @@ button:focus-visible {
 }
 
 ::-webkit-scrollbar-track {
-  background: #FAF9F7;
+  background: #FFFFFF;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #62605D;
+  background: #5C5C5C;
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #705741;
+  background: #5F5348;
 }
 
 /* Printing or saving as PDF: show sections that animate in on scroll */
